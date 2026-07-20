@@ -1,0 +1,8 @@
+streamlit
+pandas
+nltk
+scikit-learn
+PySastrawi
+pytest
+sentence-transformers
+matplotlib

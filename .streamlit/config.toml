@@ -1,0 +1,17 @@
+[theme]
+base = "dark"
+primaryColor = "#4c9a6a"
+backgroundColor = "#18181a"
+secondaryBackgroundColor = "#222224"
+textColor = "#f2f1ed"
+linkColor = "#7fd99a"
+borderColor = "#333336"
+font = "Inter, sans-serif"
+
+[server]
+headless = true
+# Disabled: with sentence-transformers/torch installed, Streamlit's file watcher
+# probes transformers' lazy submodules (e.g. zoedepth) for hot-reload paths, which
+# triggers a harmless-but-noisy "torchvision not found" warning on every run. This
+# app doesn't need hot-reload for a demo/eval workflow.
+fileWatcherType = "none"
